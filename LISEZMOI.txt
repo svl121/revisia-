@@ -1,0 +1,11 @@
+=== REVISIA — Installation sur un autre PC ===
+
+1. Dezippe ce dossier sur ton autre PC.
+2. Assure-toi d'avoir Node.js installe (https://nodejs.org).
+3. Ouvre un terminal (PowerShell) dans le dossier et lance :
+   npm install
+   npm run electron:dev
+
+Pour creer un .exe autonome sur l'autre PC :
+   npm run electron:build
+L'executable sera cree dans release\win-unpacked\Revisia.exe

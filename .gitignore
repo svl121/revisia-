@@ -1,0 +1,15 @@
+# Dépendances & builds
+node_modules/
+dist/
+release/
+
+# Environnement & secrets
+.env
+.env.local
+.env.*.local
+
+# Système & raccourcis
+*.lnk
+*.log
+.DS_Store
+Thumbs.db
